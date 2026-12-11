@@ -1,7 +1,7 @@
 (function () {
   var EN = {
     skip: 'Skip to content', nav_services: 'Services', nav_why: 'Why it matters', nav_process: 'Approach', nav_about: 'The project', nav_faq: 'FAQ',
-    closed_t: 'The project closed on 13/10/2026.', closed_d: 'This page is a showcase of it: it no longer takes requests and no services are offered.',
+    closed_t: 'Showcase page.', closed_d: 'It does not accept requests.',
     h1a: 'Websites that work for', h1b: 'EVERYONE.',
     lead: 'IN.W.E.B. designed and built modern, fast and accessible websites and applications, based on European standards and the European Accessibility Act.',
     cta_services: 'See what it did', cta_process: 'How it worked',
